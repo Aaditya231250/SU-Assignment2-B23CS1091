@@ -15,8 +15,8 @@
 | LID macro-F1 (held-out) | **0.877** | > 0.85 ✅ |
 | LID English F1 | 0.885 | — |
 | LID Hindi F1 | 0.870 | — |
-| English WER (post-processed) | **0.133** | < 0.15 ✅ |
-| Hindi WER (post-processed) | **0.045** | < 0.25 ✅ |
+| English WER | **0.133** | < 0.15 ✅ |
+| Hindi WER | **0.045** | < 0.25 ✅ |
 | MCD — MMS Maithili | **5.90** | < 8.0 ✅ |
 | Spoof EER | **0.0 %** | < 10 % ✅ |
 | FGSM min-ε (SNR > 40 dB) | **0.000250** | SNR = 54.99 dB ✅ |
