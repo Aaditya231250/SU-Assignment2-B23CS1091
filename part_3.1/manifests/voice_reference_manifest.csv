@@ -1,0 +1,2 @@
+speaker_id,audio_path,embedding_path,meta_json,duration_sec,embedding_dim,backend
+student_voice_ref,/home/aaditya/.su/assignment2/part_3.1/audi_60s_exact60.wav,/home/aaditya/.su/assignment2/part_3.1/embeddings/audi_60s_exact60_speechbrain.pt,/home/aaditya/.su/assignment2/part_3.1/embeddings/audi_60s_exact60_speechbrain.json,60.00,192,speechbrain

@@ -1,0 +1,26 @@
+{
+  "matched_clone_speecht5": {
+    "mcd_proxy": 4.950306816476384,
+    "aligned_frames": 3782,
+    "sr": 16000,
+    "hop_length": 256,
+    "mcep_order": 24,
+    "alpha": 0.42
+  },
+  "lecture_clone_speecht5": {
+    "mcd_proxy": 5.27485422249295,
+    "aligned_frames": 4092,
+    "sr": 16000,
+    "hop_length": 256,
+    "mcep_order": 24,
+    "alpha": 0.42
+  },
+  "lecture_mms": {
+    "mcd_proxy": 5.904492097832321,
+    "aligned_frames": 4024,
+    "sr": 16000,
+    "hop_length": 256,
+    "mcep_order": 24,
+    "alpha": 0.42
+  }
+}

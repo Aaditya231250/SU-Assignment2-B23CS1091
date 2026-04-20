@@ -1,0 +1,10 @@
+{
+  "backend": "speechbrain",
+  "model_source": "speechbrain/spkrec-ecapa-voxceleb",
+  "embedding_dim": 192,
+  "input_audio": "/home/aaditya/.su/assignment2/part_3.1/audi_60s_exact60.wav",
+  "embedding_path": "/home/aaditya/.su/assignment2/part_3.1/embeddings/audi_60s_exact60_speechbrain.pt",
+  "sample_rate": 16000,
+  "duration_sec": 60.0,
+  "l2_norm": 304.5880432128906
+}

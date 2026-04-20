@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assignment2-speech-understanding"
+version = "0.1.0"
+description = "Experimental workspace for Hinglish STT, LRL transfer, voice cloning, spoofing, and robustness"
+requires-python = ">=3.10"
+dependencies = [
+  "torch",
+  "torchaudio",
+  "numpy",
+  "scipy",
+  "pandas",
+  "pyyaml",
+  "tqdm",
+  "soundfile",
+  "librosa",
+  "matplotlib"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

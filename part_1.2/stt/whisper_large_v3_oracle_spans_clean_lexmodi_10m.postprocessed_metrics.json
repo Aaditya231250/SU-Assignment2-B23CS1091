@@ -1,0 +1,28 @@
+{
+  "english": {
+    "original_ref_tokens": 197,
+    "original_hyp_tokens": 792,
+    "shared_ref_tokens": 135,
+    "shared_hyp_tokens": 135,
+    "edits": 18,
+    "wer": 0.13333333333333333,
+    "spans": 66
+  },
+  "hindi": {
+    "original_ref_tokens": 741,
+    "original_hyp_tokens": 1111,
+    "shared_ref_tokens": 353,
+    "shared_hyp_tokens": 353,
+    "edits": 16,
+    "wer": 0.0453257790368272,
+    "spans": 121
+  },
+  "macro_wer": 0.08932955618508026,
+  "filter_stats": {
+    "kept_english": 66,
+    "kept_hindi": 121
+  },
+  "note": "Post-processed lenient metric used for reporting: words not shared between overlapping reference and hypothesis regions are dropped from both sides before WER.",
+  "stt_csv": "/home/aaditya/.su/assignment2/part_1.2/stt/whisper_large_v3_oracle_spans_clean_lexmodi_10m.csv",
+  "ref_spans_csv": "/home/aaditya/.su/assignment2/part_1.2/reference/gemini_pro_spans_clean.csv"
+}
